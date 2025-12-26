@@ -1,0 +1,16 @@
+# 忽略数据集和基准测试
+DIV2K/
+Benchmark/
+*.png
+*.jpg
+
+# 忽略临时文件
+__pycache__/
+*.pyc
+
+# 忽略所有实验日志 (experiment文件夹)
+experiment/
+
+# 忽略压缩包
+*.tar
+*.zip
